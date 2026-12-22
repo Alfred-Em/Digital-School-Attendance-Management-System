@@ -53,17 +53,20 @@ flutter test
 
 Flutter supports Android, iOS, web, Windows, macOS, and Linux targets when their platform toolchains are installed.
 
-## Link the project to GitHub
+## Push this project to GitHub
 
-Create an empty repository on GitHub (do not add a README or license there), then replace `YOUR-USERNAME` and `YOUR-REPOSITORY` below with its details:
+This project is already connected to `https://github.com/Alfred-Em/DIGITAL-SCHOOL-ATTENDANCE-MANAGEMENT-SYSTEM.git` as the `origin` remote, and its local branch is `main`. Do not run `git init`, `git remote add origin`, or create another initial commit.
+
+Run each command separately in PowerShell. First authenticate with GitHub CLI:
 
 ```powershell
-git init
-git add .
-git commit -m "Build Group 7 attendance management app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+& 'C:\Program Files\GitHub CLI\gh.exe' auth login
+```
+
+Choose GitHub.com and HTTPS, then finish the browser sign-in. After authentication completes, publish the branch:
+
+```powershell
 git push -u origin main
 ```
 
-If Git already has a remote configured, inspect it with `git remote -v`; use `git remote set-url origin ...` to change the URL rather than adding a second `origin`. GitHub authentication may prompt you to sign in or use a personal access token.
+For later updates, use `git push`. To check the configured remote, run `git remote -v`. Never share your password or access token in chat.
